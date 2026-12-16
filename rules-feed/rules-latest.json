@@ -1,0 +1,472 @@
+{
+  "version": "v2026.12",
+  "updatedAt": "2026-12-14",
+  "lastCheckedAt": "2026-12-16 11:10 KST",
+  "sourceNote": "식약처 의료기기법(제20~24조)·시행규칙·표시기재 규정 및 SaMD/사이버보안 가이드라인 기본 룰셋",
+  "changelog": [
+    {
+      "version": "v2026.12",
+      "date": "2026-12-14",
+      "summary": "식약처 의료기기법 제20~24조 표시기재 필수항목 14종 및 1~4등급·SaMD 과장표현 금지 규칙 5종 공개 피드 최초 발행"
+    }
+  ],
+  "recentNotices": [
+    {
+      "title": "의료기기법 (용기·첨부문서 기재사항 제20~22조 · 거짓·과대광고 금지 제24조)",
+      "date": "2026-12-14",
+      "source": "국가법령정보센터",
+      "url": "https://www.law.go.kr/법령/의료기기법"
+    },
+    {
+      "title": "의료기기법 시행규칙 (등급별 신고·인증·허가 절차 및 첨부문서 기재사항)",
+      "date": "2026-12-14",
+      "source": "국가법령정보센터",
+      "url": "https://www.law.go.kr/법령/의료기기법시행규칙"
+    },
+    {
+      "title": "의료기기 품목 및 품목별 등급에 관한 규정 · 표시·기재 기준 고시 목록",
+      "date": "2026-12-14",
+      "source": "식품의약품안전처",
+      "url": "https://www.mfds.go.kr/brd/m_211/list.do"
+    }
+  ],
+  "mandatoryItems": [
+    {
+      "id": "MAND-01",
+      "title": "품목명 및 모델명 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제20조(용기 등의 기재사항) · 의료기기 표시·기재 등에 관한 규정 제4조",
+      "keywords": [
+        "품목명",
+        "제품명",
+        "모델명",
+        "형명"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "표시기재(라벨) 및 첨부문서에 허가·인증·신고된 품목명과 모델명을 정확히 기재하세요."
+    },
+    {
+      "id": "MAND-02",
+      "title": "사용목적 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제22조(첨부문서의 기재사항) · 시행규칙 제43조",
+      "keywords": [
+        "사용목적",
+        "사용 목적",
+        "적응증"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "기술문서와 동일한 승인 범위 내의 사용목적을 첨부문서에 명확히 기재하세요."
+    },
+    {
+      "id": "MAND-03",
+      "title": "사용방법 및 조작순서 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제22조 · 의료기기 표시·기재 등에 관한 규정 제6조",
+      "keywords": [
+        "사용방법",
+        "사용 방법",
+        "조작방법",
+        "작동방법"
+      ],
+      "severity": "warning",
+      "enabled": true,
+      "recommendation": "사용 전 준비, 조작 절차, 사용 후 보관·관리 방법을 첨부문서에 포함하세요."
+    },
+    {
+      "id": "MAND-04",
+      "title": "사용 시 주의사항(금기·경고) 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제22조 · 의료기기 표시·기재 등에 관한 규정 제6조",
+      "keywords": [
+        "사용 시 주의사항",
+        "주의사항",
+        "경고",
+        "금기"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "환자 안전과 직결되는 경고, 금기사항 및 사용 시 주의사항을 빠짐없이 기재하세요."
+    },
+    {
+      "id": "MAND-05",
+      "title": "저장방법 및 보관조건 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "non_electronic",
+        "electronic",
+        "sterile_biomaterial"
+      ],
+      "lawRef": "의료기기법 제20조·제22조 · 시행규칙 제43조",
+      "keywords": [
+        "보관온도",
+        "보관조건",
+        "보관 조건",
+        "저장방법",
+        "저장 방법"
+      ],
+      "severity": "warning",
+      "enabled": true,
+      "recommendation": "시험성적서 및 기술문서에서 검증된 보관온도·습도 등 저장방법을 기재하세요."
+    },
+    {
+      "id": "MAND-06",
+      "title": "제조원(수입원) 상호 및 주소 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제20조 제1항 제1호 · 제21조",
+      "keywords": [
+        "제조원",
+        "제조업자",
+        "수입원",
+        "수입업자"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "제조업자(또는 수입업자)의 상호 및 주소를 용기·외장과 첨부문서에 기재하세요."
+    },
+    {
+      "id": "MAND-07",
+      "title": "\"의료기기\" 표시 문구 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제20조 제1항 제5호 · 의료기기 표시·기재 등에 관한 규정 제4조",
+      "keywords": [
+        "의료기기",
+        "본 제품은 의료기기"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "용기·외장 및 첨부문서에 \"의료기기\"라는 문자를 명확히 표기하세요."
+    },
+    {
+      "id": "MAND-08",
+      "title": "제조번호(LOT/버전) 및 제조연월일 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제20조 제1항 제3호 · 의료기기 표시·기재 등에 관한 규정 제4조",
+      "keywords": [
+        "제조번호",
+        "로트번호",
+        "LOT",
+        "제조연월일",
+        "제조일자",
+        "배포일자"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "추적성 확보를 위해 라벨/UI 정보화면에 제조번호(LOT 또는 버전 식별자)와 제조연월일(배포일자)을 기재하세요."
+    },
+    {
+      "id": "MAND-09",
+      "title": "부작용(이상사례) 보고 안내 문구 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "all"
+      ],
+      "lawRef": "의료기기법 제22조 · 제31조(부작용 관리) · 표시·기재 규정",
+      "keywords": [
+        "부작용",
+        "이상사례",
+        "의료기기안전정보원",
+        "부작용 보고"
+      ],
+      "severity": "warning",
+      "enabled": true,
+      "recommendation": "사용 중 이상사례·부작용 발생 시 식약처(한국의료기기안전정보원) 보고 안내 문구를 첨부문서에 기재하세요."
+    },
+    {
+      "id": "MAND-10",
+      "title": "정격전원 및 전기적 안전 정보 기재",
+      "grades": [
+        2,
+        3
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "lawRef": "의료기기법 제20조·제22조 · 의료기기 전기·기계적 안전에 관한 공통기준규격",
+      "keywords": [
+        "정격전원",
+        "정격전압",
+        "정격입력",
+        "전원"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "전자의료기기의 정격전압, 주파수, 소비전력(또는 배터리 규격)을 시험성적서와 동일하게 기재하세요."
+    },
+    {
+      "id": "MAND-11",
+      "title": "일회용 및 재사용 금지 표기",
+      "grades": [
+        3,
+        4
+      ],
+      "categories": [
+        "sterile_biomaterial"
+      ],
+      "lawRef": "의료기기법 제20조 제1항 제6호 · 의료기기 표시·기재 등에 관한 규정 제4조",
+      "keywords": [
+        "일회용",
+        "재사용 금지",
+        "재사용금지",
+        "1회용",
+        "단회 사용"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "멸균 일회용 의료기기는 \"일회용\" 및 \"재사용 금지\" 문구(또는 표준 심볼)를 반드시 기재하세요."
+    },
+    {
+      "id": "MAND-12",
+      "title": "멸균방법 및 사용기한(유효기간) 기재",
+      "grades": [
+        3,
+        4
+      ],
+      "categories": [
+        "sterile_biomaterial"
+      ],
+      "lawRef": "의료기기법 제20조 · 의료기기 표시·기재 등에 관한 규정 제4조·제6조",
+      "keywords": [
+        "멸균방법",
+        "멸균 방법",
+        "습열멸균",
+        "EO가스",
+        "감마선",
+        "방사선",
+        "사용기한",
+        "유효기간"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "멸균 의료기기는 멸균방법과 검증된 사용기한(유효기간)을 기술문서·시험성적서와 일치시켜 기재하세요."
+    },
+    {
+      "id": "MAND-14",
+      "title": "소프트웨어 버전 및 최소 동작 환경(OS/사양) 기재",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "samd"
+      ],
+      "lawRef": "의료기기법 제22조 · 의료기기 소프트웨어 허가·심사 가이드라인",
+      "keywords": [
+        "소프트웨어 버전",
+        "SW 버전",
+        "버전",
+        "운영체제",
+        "OS",
+        "권장 사양"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "SaMD 첨부문서(전자적 사용설명서 포함)에 허가된 소프트웨어 버전 및 최소/권장 OS·하드웨어 사양을 명확히 기재하세요."
+    },
+    {
+      "id": "MAND-15",
+      "title": "사이버보안·네트워크 보안 주의사항 기재",
+      "grades": [
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "samd"
+      ],
+      "lawRef": "의료기기법 제22조 · 의료기기의 사이버보안 허가·심사 기준 가이드라인",
+      "keywords": [
+        "사이버보안",
+        "보안 업데이트",
+        "접근 권한",
+        "암호화",
+        "네트워크 보안",
+        "백신"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "계정 관리, 보안 패치 적용, 비인가 접근 차단 등 사이버보안 운영 주의사항을 첨부문서에 포함하세요."
+    }
+  ],
+  "exaggerationRules": [
+    {
+      "id": "EXAG-01",
+      "title": "1등급 비전자 기구 — 허가범위 초과 치료·교정 표현",
+      "grades": [
+        1
+      ],
+      "categories": [
+        "non_electronic"
+      ],
+      "lawRef": "의료기기법 제24조(기재 및 광고의 금지 등) 제2항 · 제26조",
+      "keywords": [
+        "척추 교정",
+        "재활 치료 효과",
+        "근본적 치료",
+        "완치",
+        "질병 예방"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "신고된 1등급 기구의 사용목적을 벗어나는 치료·교정 효능 표현을 삭제하세요."
+    },
+    {
+      "id": "EXAG-02",
+      "title": "2등급 측정기기 — 진단·치료 효능 과장 표현",
+      "grades": [
+        2
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "lawRef": "의료기기법 제24조(기재 및 광고의 금지 등) 제2항 · 제26조",
+      "keywords": [
+        "자가 진단",
+        "치료 효과 확인",
+        "고혈압 완치",
+        "부정맥 진단",
+        "질병 치료"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "측정 보조기기이므로 \"자가 진단\", \"치료 효과 확인\" 등 진단·치료 표방 문구를 제거하세요."
+    },
+    {
+      "id": "EXAG-03",
+      "title": "3등급 에너지 치료기기 — 미승인 미용·영구 효과 과장 표현",
+      "grades": [
+        3
+      ],
+      "categories": [
+        "electronic"
+      ],
+      "lawRef": "의료기기법 제24조 제2항 · 의료기기 허가·신고·심사 등에 관한 규정",
+      "keywords": [
+        "영구적 지방 제거",
+        "피부 재생",
+        "영구적 효과",
+        "부작용 없음",
+        "100% 완치"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "허가된 사용목적(\"통증 완화\")을 넘어서는 지방 제거·피부 재생·영구 효과 표현을 삭제하세요."
+    },
+    {
+      "id": "EXAG-04",
+      "title": "4등급 필러 — 영구 개선 및 미허가 시술 부위 과장 표현",
+      "grades": [
+        4
+      ],
+      "categories": [
+        "sterile_biomaterial"
+      ],
+      "lawRef": "의료기기법 제24조 제2항 · 제26조(일반행위의 금지)",
+      "keywords": [
+        "영구적 개선",
+        "코·이마 볼륨 증대",
+        "코 볼륨",
+        "영구 지속",
+        "무부작용"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "임상시험으로 입증된 \"안면부 주름의 일시적 개선\" 범위 외의 영구 개선 및 미허가 부위 표현을 삭제하세요."
+    },
+    {
+      "id": "EXAG-05",
+      "title": "소프트웨어/SaMD — 의사 판독 대체·확진 과장 표현",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "categories": [
+        "samd"
+      ],
+      "lawRef": "의료기기법 제24조 제2항 · 인공지능(AI) 기반 의료기기 허가·심사 가이드라인",
+      "keywords": [
+        "단독 진단",
+        "의사 판독 대체",
+        "확진 가능",
+        "100% 정확",
+        "오진 없음",
+        "자동 확진"
+      ],
+      "severity": "critical",
+      "enabled": true,
+      "recommendation": "진단 보조(CADe/CADx) 소프트웨어는 최종 의학적 판단이 전문의에게 있음을 명시하고 \"단독 진단·확진\" 표현을 삭제하세요."
+    }
+  ]
+}
